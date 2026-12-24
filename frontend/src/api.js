@@ -4,7 +4,7 @@
 // specs/spec.md + tasks.md.
 //
 // API base: defaults to same-origin "/auth" (nginx proxies /auth/* to BACKEND_PORT).
-// Override with VITE_API_BASE only for direct-to-backend (e.g. http://localhost:8003).
+// Override with VITE_API_BASE only for direct-to-backend (e.g. http://localhost:8013).
 
 const BASE = (import.meta.env.VITE_API_BASE ?? '').replace(/\/$/, '')
 

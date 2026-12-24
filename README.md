@@ -187,8 +187,8 @@ docker compose exec frontend nginx -s reload
 
 | 서비스 | 포트 변수 | 기본 TCP 포트 | 외부 개방 |
 |---|---|---|---|
-| 브라우저 화면 | `FRONTEND_PORT` | 5176 | 필요 |
-| 인증 API·JWKS | `BACKEND_PORT` | 8003 | 필요할 때만 |
+| 브라우저 화면 | `FRONTEND_PORT` | 5186 | 필요 |
+| 인증 API·JWKS | `BACKEND_PORT` | 8013 | 필요할 때만 |
 | PostgreSQL | — | 5432 (컨테이너 내부) | — |
 
 * 브라우저는 프런트엔드 포트 하나로 접속하며 nginx가 `/auth/` 아래 API 요청을 인증 서비스로 전달
@@ -198,7 +198,7 @@ docker compose exec frontend nginx -s reload
 * Linux에서 프런트엔드 기본 포트로 직접 접속할 때의 ufw 예시
 
 ```bash
-sudo ufw allow 5176/tcp
+sudo ufw allow 5186/tcp
 ```
 
 # SNS 콘솔에 등록할 콜백 주소
