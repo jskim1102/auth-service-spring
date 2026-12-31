@@ -1,6 +1,7 @@
 package ai.deepi.auth.session;
 
 import ai.deepi.auth.common.config.AuthSettings;
+import ai.deepi.auth.common.web.CookieReader;
 import jakarta.servlet.http.HttpServletResponse;
 import java.time.Duration;
 import org.springframework.http.HttpHeaders;
@@ -11,7 +12,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class RefreshCookie {
 
-    static final String NAME = "refresh_token";
+    static final String NAME = CookieReader.PREFIX + "refresh_token";
 
     // 같은 주소의 다른 API에는 보내지 않음
     private static final String PATH = "/auth";

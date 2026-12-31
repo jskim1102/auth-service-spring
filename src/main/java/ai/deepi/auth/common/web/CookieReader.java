@@ -11,6 +11,9 @@ public final class CookieReader {
 
     private static final Pattern ESCAPE = Pattern.compile("\\\\(?:([0-3][0-7][0-7])|(.))");
 
+    // 같은 호스트의 다른 포트에서도 쿠키 이름이 겹친다.
+    public static final String PREFIX = System.getenv().getOrDefault("AUTH_COOKIE_PREFIX", "");
+
     private CookieReader() {}
 
     public static @Nullable String read(HttpServletRequest request, String name) {

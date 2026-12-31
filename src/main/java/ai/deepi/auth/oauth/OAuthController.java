@@ -34,7 +34,7 @@ class OAuthController {
     record ExchangeRequest(@NotNull String code) {}
 
     private static final String PATH = "/auth/oauth";
-    private static final String NONCE_COOKIE = "oauth_browser_nonce";
+    private static final String NONCE_COOKIE = CookieReader.PREFIX + "oauth_browser_nonce";
 
     private final OAuthService service;
     private final AuthSettings settings;
